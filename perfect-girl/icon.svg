@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ff86bd"/>
+      <stop offset="1" stop-color="#3a0f26"/>
+    </linearGradient>
+    <linearGradient id="hair" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ff6fb0"/>
+      <stop offset="1" stop-color="#c81e6e"/>
+    </linearGradient>
+    <linearGradient id="eye" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#8be8ff"/>
+      <stop offset="0.55" stop-color="#5aa8ff"/>
+      <stop offset="1" stop-color="#3b4fd6"/>
+    </linearGradient>
+    <radialGradient id="blush" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#ff7ab0"/>
+      <stop offset="1" stop-color="#ff7ab0" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <!-- rounded background -->
+  <rect width="512" height="512" rx="112" fill="url(#bg)"/>
+
+  <!-- back hair -->
+  <path d="M116 250 C116 132 196 74 256 74 C316 74 396 132 396 250
+           C396 340 388 404 372 452 L140 452 C124 404 116 340 116 250 Z"
+        fill="url(#hair)"/>
+
+  <!-- face -->
+  <path d="M168 232 C168 168 206 128 256 128 C306 128 344 168 344 232
+           C344 300 306 350 256 350 C206 350 168 300 168 232 Z"
+        fill="#ffe6de"/>
+
+  <!-- ears -->
+  <circle cx="170" cy="250" r="16" fill="#ffe6de"/>
+  <circle cx="342" cy="250" r="16" fill="#ffe6de"/>
+
+  <!-- bangs -->
+  <path d="M160 236 C158 156 206 108 256 108 C306 108 354 156 352 236
+           C338 196 316 178 300 200 C296 168 276 156 256 156
+           C236 156 216 168 212 200 C196 178 174 196 160 236 Z"
+        fill="url(#hair)"/>
+  <!-- side locks -->
+  <path d="M160 236 C150 300 150 360 168 424 C150 400 132 350 132 268 C132 250 150 238 160 236 Z" fill="url(#hair)"/>
+  <path d="M352 236 C362 300 362 360 344 424 C362 400 380 350 380 268 C380 250 362 238 352 236 Z" fill="url(#hair)"/>
+
+  <!-- blush -->
+  <ellipse cx="204" cy="288" rx="26" ry="16" fill="url(#blush)"/>
+  <ellipse cx="308" cy="288" rx="26" ry="16" fill="url(#blush)"/>
+
+  <!-- eyebrows -->
+  <path d="M186 232 q24 -14 48 -4" stroke="#b8446f" stroke-width="7" fill="none" stroke-linecap="round"/>
+  <path d="M278 228 q24 -10 48 4" stroke="#b8446f" stroke-width="7" fill="none" stroke-linecap="round"/>
+
+  <!-- eyes -->
+  <g>
+    <path d="M182 258 q28 -30 58 0 q-28 34 -58 0 Z" fill="#3a1526"/>
+    <ellipse cx="211" cy="262" rx="24" ry="27" fill="url(#eye)"/>
+    <circle cx="211" cy="264" r="11" fill="#241033"/>
+    <circle cx="205" cy="255" r="7" fill="#ffffff"/>
+    <circle cx="219" cy="272" r="4" fill="#ffffff" opacity="0.85"/>
+  </g>
+  <g>
+    <path d="M272 258 q28 -30 58 0 q-28 34 -58 0 Z" fill="#3a1526"/>
+    <ellipse cx="301" cy="262" rx="24" ry="27" fill="url(#eye)"/>
+    <circle cx="301" cy="264" r="11" fill="#241033"/>
+    <circle cx="295" cy="255" r="7" fill="#ffffff"/>
+    <circle cx="309" cy="272" r="4" fill="#ffffff" opacity="0.85"/>
+  </g>
+
+  <!-- nose + mouth -->
+  <path d="M254 288 l4 8 l-6 0 Z" fill="#e7a999"/>
+  <path d="M238 312 q18 20 38 0" stroke="#c04a63" stroke-width="6" fill="none" stroke-linecap="round"/>
+
+  <!-- hair heart clip / bow -->
+  <path d="M318 150 c8 -12 30 -10 30 6 c0 14 -22 24 -30 30 c-8 -6 -30 -16 -30 -30 c0 -16 22 -18 30 -6 Z" fill="#ffd23f"/>
+
+  <!-- little heart accent -->
+  <path d="M256 392 c6 -9 22 -7 22 4 c0 10 -16 18 -22 22 c-6 -4 -22 -12 -22 -22 c0 -11 16 -13 22 -4 Z" fill="#ff4f9a"/>
+</svg>
